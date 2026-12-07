@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import { completeProgress, getProgress, listProgress, startProgress, updateProgress } from '../controllers/progressController.js';
+import { protect } from '../middleware/authMiddleware.js';
+const router = Router();
+router.use(protect);
+router.get('/', listProgress);
+router.get('/:caseId', getProgress);
+router.post('/start', startProgress);
+router.put('/:caseId', updateProgress);
+router.post('/:caseId/complete', completeProgress);
+export default router;

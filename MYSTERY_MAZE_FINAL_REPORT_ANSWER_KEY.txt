@@ -1,0 +1,116 @@
+MYSTERY MAZE - FINAL REPORT ANSWER KEY
+======================================
+
+Use this file to test the three-field Final Investigation Report.
+
+1. Responsible Person
+2. Motive
+3. What Actually Happened
+
+Supporting evidence is collected automatically. Discover all required clues
+before submitting the report.
+
+
+CASE 1 - THE MISSING BLUE DIAMOND
+---------------------------------
+
+Responsible Person:
+Hina Raza
+
+Motive:
+Sell the diamond to pay a large debt
+
+What Actually Happened:
+Hina used her master key during the power cut, removed the diamond, and hid it inside a fake fire extinguisher in her office.
+
+Required Collected Evidence:
+- Opened Glass Box
+- Master Key Record
+- Hina Camera Footage
+- Fake Fire Extinguisher
+
+
+CASE 2 - THE SECRET IN ROOM 207
+-------------------------------
+
+Responsible Person:
+Fahad Iqbal
+
+Motive:
+Protect his grandfather from an old false smuggling accusation
+
+What Actually Happened:
+Fahad helped Hamza leave Room 207 through the hidden tunnel while Hamza collected evidence about the passage.
+
+Required Collected Evidence:
+- Second Tea Cup
+- Hidden Tunnel Door
+- Tunnel Mud
+- Tunnel Key
+
+
+CASE 3 - THE STOLEN EXAM PAPERS
+-------------------------------
+
+Responsible Person:
+Nadia Farooq
+
+Motive:
+Help her failing younger brother pass his exams
+
+What Actually Happened:
+Nadia used the spare key to enter the principal’s office and printed copies in the computer lab with her staff password.
+
+Required Collected Evidence:
+- Missing Spare Key
+- Late Printer History
+- Nadia Lab Footage
+- Nadia Desk Evidence
+
+
+CASE 4 - THE VANISHING WEDDING NECKLACE
+---------------------------------------
+
+Responsible Person:
+Yasir Qureshi
+
+Motive:
+Sell the necklace to repay gambling debt
+
+What Actually Happened:
+Yasir placed his camera bag near the wardrobe and put the necklace inside it while taking photographs.
+
+Required Collected Evidence:
+- Necklace Second Photo
+- Black Bag Thread
+- Necklace Camera Bag
+- Necklace First Photo
+
+
+CASE 5 - THE LIGHTHOUSE MESSAGE
+-------------------------------
+
+Responsible Person:
+Imran Shah
+
+Motive:
+Keep and secretly sell valuable shipwreck coins
+
+What Actually Happened:
+Imran connected the wire to create strange signals and locked Naveed in the basement after Naveed discovered his secret.
+
+Required Collected Evidence:
+- Lamp Room Wire
+- Imran Footprints
+- Red Boat Coins
+- Naveed Basement
+
+
+TESTING NOTES
+-------------
+
+- Select the exact wording shown in each report dropdown.
+- Collect all required evidence before submitting.
+- Incorrect answers should provide a hint and allow another attempt.
+- Correct answers should show the solved popup, explanation, supporting clues,
+  points, and the next unlocked case.

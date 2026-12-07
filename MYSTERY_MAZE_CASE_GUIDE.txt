@@ -1,0 +1,737 @@
+
+# MYSTERY MAZE - UPDATED STORY AND FINAL THEORY GUIDE
+
+This guide is the canonical reference for the five seeded cases in
+server/seed/seedCases.js. The game now uses these Pakistani detective
+stories, the blue lantern connection, and the final-report answers below.
+
+Use the exact case titles, responsible people, motives, explanations, and
+supporting evidence listed here when checking the game.
+
+# 3. STORY 1 – THE SECRET OF HAVELI NO. 7
+**Difficulty:** Easy
+
+**Location:** An old family haveli in Lahore, Pakistan.
+
+### Case Introduction – What Happened?
+Haveli No. 7 is an old family home in Lahore.
+
+For many years, it belonged to the wealthy Qureshi family.
+
+One evening, the family gathered to discuss selling the property.
+
+The next morning, the original property documents were missing.
+
+Even stranger, the caretaker, Nadeem, had disappeared.
+
+A note was found on his desk:
+
+"I know what happened to the documents. Do not trust everyone in this house."
+
+The family believes Nadeem stole the documents and ran away.
+
+However, his belongings are still inside his room, and his last phone call was made to someone inside the haveli.
+
+You have been called to investigate.
+
+Someone in this house is hiding the truth.
+
+### Characters
+
+1. Ayesha Qureshi – The current owner of the haveli.
+2. Hamza Qureshi – Ayesha's cousin who wants the property sold.
+3. Sana Malik – The family lawyer.
+4. Nadeem Ahmed – The missing caretaker.
+5. Rashid Khan – The old security guard.
+
+### Main Evidence
+
+1. Missing Key – Found near Nadeem's room. It belongs to the old storage room.
+2. Torn Agreement – Found in Hamza's room. It shows that he secretly agreed to sell the haveli.
+3. Security Register – Shows Hamza entering the storage area at 11:40 PM.
+4. Hidden Property File – Proves that the property was not legally approved for sale.
+5. Nadeem's Voice Message – Reveals that he discovered someone changing the original property records.
+6. Lawyer's Letter – Shows that Sana warned the family about suspicious document changes.
+
+### Final Truth
+**Responsible Person:** Hamza Qureshi.
+
+**Motive:** He wanted to sell the property and receive money without the family's proper permission.
+
+**What Happened:**
+
+Hamza secretly entered the storage room and took the original documents.
+
+He planned to use a false agreement to sell the property.
+
+Nadeem discovered his plan and left the haveli to find help.
+
+Hamza made it look as if Nadeem had stolen the documents.
+
+The real crime was attempted property fraud.
+
+**Supporting Evidence:**
+
+- Torn Agreement.
+- Security Register.
+- Hidden Property File.
+- Nadeem's Voice Message.
+
+### Player Objective
+Discover who took the original property documents and why Nadeem disappeared.
+
+### Gameplay Requirements
+This level should teach players the basic mechanics.
+
+Allow players to:
+
+- Explore the haveli.
+- Inspect rooms and furniture.
+- Talk to characters.
+- Collect evidence.
+- Read documents.
+- Review evidence in the evidence board.
+- Submit the final report.
+Do not introduce complicated misleading information in this level.
+
+The player should understand how investigations work by completing this case.
+
+---
+
+# 4. STORY 2 – THE LAST TRAIN TO KARACHI
+**Difficulty:** Easy to Medium.
+
+**Location:** An old railway station in Lahore, Pakistan.
+
+### Case Introduction – What Happened?
+A passenger named Hamza Siddiqui was travelling from Lahore to Karachi.
+
+He was carrying an important suitcase.
+
+According to railway staff, Hamza boarded the train at night.
+
+But when the train reached Karachi, his seat was empty.
+
+His suitcase was also missing.
+
+The railway station received a strange phone call the next morning:
+
+"Do not search for the passenger. Search for the person who checked his ticket."
+
+Three people were involved in his journey, and all of them tell different stories.
+
+You must discover what really happened.
+
+### Characters
+
+1. Hamza Siddiqui – The missing passenger.
+2. Bilal Ahmed – The ticket inspector.
+3. Mehwish Khan – A passenger sitting near Hamza.
+4. Farhan Ali – The station manager.
+5. Zubair Malik – A porter who handled the luggage.
+
+### Main Evidence
+
+1. Wrong Ticket – Shows a different seat number from the one Hamza originally booked.
+2. Station Camera Photograph – Shows Zubair carrying Hamza's suitcase away from the platform.
+3. Passenger's Note – Says: "If anything happens, contact Mehwish."
+4. Ticket Register – Shows Bilal changed Hamza's seat after the ticket was issued.
+5. Hidden Luggage Receipt – Shows the suitcase was stored in a private station room.
+6. Mehwish's Message – Reveals that Hamza planned to expose a fake railway contract.
+
+### Final Truth
+**Responsible Person:** Bilal Ahmed.
+
+**Motive:** He wanted to stop Hamza from exposing a fake railway contract involving him.
+
+**What Happened:**
+
+Bilal changed Hamza's seat information and arranged for his suitcase to be moved away from the platform.
+
+Hamza noticed the suspicious activity and left the station before boarding.
+
+Mehwish helped him leave safely.
+
+Zubair was following instructions and did not know the complete plan.
+
+### Supporting Evidence
+
+- Wrong Ticket.
+- Ticket Register.
+- Hidden Luggage Receipt.
+- Mehwish's Message.
+
+### Player Objective
+Discover why Hamza disappeared and who changed his travel records.
+
+### Gameplay Requirements
+Introduce conflicting statements.
+
+For example:
+
+- Bilal claims he never changed the ticket.
+- Zubair says he moved the suitcase because the station manager asked him.
+- Farhan says he never gave such instructions.
+- Mehwish provides information that contradicts Bilal's story.
+Players must compare what characters say with what the evidence proves.
+
+Include one misleading clue, but make sure the player can eventually understand why it was misleading.
+
+---
+
+# 5. STORY 3 – THE GUEST WHO NEVER ARRIVED
+**Difficulty:** Medium.
+
+**Location:** A mountain guesthouse in Murree, Pakistan.
+
+### Case Introduction – What Happened?
+A young woman named Areeba booked a room at a quiet guesthouse in Murree.
+
+She paid in advance and sent a message to the owner:
+
+"I have arrived. Please do not tell anyone I am here."
+
+But the owner claims Areeba never arrived.
+
+The guest register shows her booking, but there is no check-in record.
+
+A few hours later, someone entered her room and removed several documents.
+
+The guesthouse staff say they know nothing.
+
+However, one guest has been asking strange questions about Areeba.
+
+You must discover who Areeba really is and why someone wants to find her.
+
+### Characters
+
+1. Areeba Noor – The mysterious guest.
+2. Imran Shah – The guesthouse owner.
+3. Hina Ahmed – The receptionist.
+4. Kamran Malik – Another guest who claims he never met Areeba.
+5. Faisal Khan – A local driver who brought someone to the guesthouse.
+
+### Main Evidence
+
+1. Booking Record – Confirms that Areeba paid for her room two days before arriving.
+2. Room Photograph – Shows a suitcase and documents inside the room.
+3. Receptionist's Diary – Records a late-night visitor who asked for Areeba.
+4. Driver's Receipt – Shows Kamran arrived using a different name.
+5. Torn Photograph – Shows Kamran standing beside Areeba at an office.
+6. Hidden Letter – Reveals that Areeba discovered false records in a company.
+7. Missing Document Copy – Shows that Areeba had taken copies of important company records before leaving.
+
+### Final Truth
+**Responsible Person:** Kamran Malik.
+
+**Motive:** He wanted to recover documents that could expose his involvement in financial fraud.
+
+**What Happened:**
+
+Areeba discovered that Kamran was using false company records.
+
+She booked the guesthouse under a different name to stay away from him.
+
+Kamran followed her and searched her room for the documents.
+
+However, Areeba had already left with copies of the important evidence.
+
+Imran and Hina were hiding her location because they wanted to protect her.
+
+### Supporting Evidence
+
+- Driver's Receipt.
+- Torn Photograph.
+- Hidden Letter.
+- Receptionist's Diary.
+- Missing Document Copy.
+
+### Player Objective
+Discover why Areeba was hiding and who searched her room.
+
+### Gameplay Requirements
+Increase the investigation complexity.
+
+Introduce:
+
+- Characters using incomplete or misleading information.
+- Different names used by the same person.
+- Evidence discovered in separate locations.
+- Documents that explain other clues.
+- One or two red herrings.
+Do not reveal the complete truth through a single evidence item.
+
+Players must connect multiple clues to understand what happened.
+
+---
+
+# 6. STORY 4 – THE MIDNIGHT SHOW
+**Difficulty:** Medium to Hard.
+
+**Location:** An old cinema hall in Karachi, Pakistan.
+
+### Case Introduction – What Happened?
+A cinema called Royal Palace has been closed for many years.
+
+The owner recently decided to reopen it for one special night.
+
+The main attraction was an old film that had never been shown publicly.
+
+But just before the screening, the original film reel disappeared.
+
+The cinema's projector was also switched on at midnight, even though nobody was supposed to be inside.
+
+The owner received a message:
+
+"Some stories should never be shown."
+
+The cinema staff are frightened.
+
+You must discover who took the film reel and what it contains.
+
+### Characters
+
+1. Salman Raza – The cinema owner.
+2. Nadia Ahmed – The former projectionist.
+3. Usman Shah – The cinema manager.
+4. Raza Ali – A journalist interested in the old film.
+5. Mariam Khan – A former employee who knows the cinema's history.
+
+### Main Evidence
+
+1. Empty Film Box – Confirms that the original reel is missing.
+2. Projector Record – Shows that the projector was used at 12:15 AM.
+3. Manager's Key – Opens the room where the reel was stored.
+4. Old Newspaper – Reports that the cinema closed after a mysterious incident.
+5. Recovered Film Clip – Shows someone secretly removing old financial records from the cinema office.
+6. Nadia's Letter – Reveals that she kept a copy of the original recording.
+7. Old Payment Record – Shows unusual financial transactions involving the cinema management.
+8. Mariam's Diary – Reveals that she witnessed an argument about the old financial records years ago.
+
+### Final Truth
+**Responsible Person:** Usman Shah.
+
+**Motive:** He wanted to destroy the recording because it showed his family's involvement in stealing money from the cinema many years ago.
+
+**What Happened:**
+
+Usman secretly took the original film reel and tried to make it look like the cinema's old equipment had failed.
+
+However, Nadia had already saved a copy of the important recording.
+
+The film was not just entertainment. It contained proof of an old financial crime.
+
+### Supporting Evidence
+
+- Projector Record.
+- Manager's Key.
+- Recovered Film Clip.
+- Nadia's Letter.
+- Old Payment Record.
+
+### Player Objective
+Discover who stole the film reel and what secret the old recording contains.
+
+### Gameplay Requirements
+Make this case more layered.
+
+Introduce:
+
+- Events from the past that affect the present.
+- Characters with hidden personal motives.
+- Evidence that appears unrelated at first.
+- Conflicting timelines or accounts.
+- A revelation that changes the player's understanding of an earlier discovery.
+The player should need to compare different evidence items before reaching the correct conclusion.
+
+The blue lantern symbol should appear again, but its meaning should remain unclear.
+
+---
+
+# 7. STORY 5 – THE SECRET BENEATH THE CITY
+**Difficulty:** Hard – Final Level.
+
+**Location:** An underground archive beneath an old records office in Lahore, Pakistan.
+
+### Case Introduction – What Happened?
+After solving four mysterious cases, you notice something strange.
+
+Each case contains the same small symbol: a blue lantern.
+
+At first, you believed the cases were unrelated.
+
+But the documents, photographs and messages suggest otherwise.
+
+All four cases point toward an old records office in Lahore.
+
+You discover a hidden entrance beneath the building.
+
+Inside is an underground archive containing hundreds of documents.
+
+Someone has been collecting information about property fraud, missing records and powerful people for many years.
+
+But the biggest surprise is still waiting.
+
+Someone has been guiding your investigation from the beginning.
+
+Who created this trail?
+
+And why did they choose you?
+
+### Characters
+
+1. Ayesha Qureshi – The person from the first case who has returned with new information.
+2. Salman Raza – The cinema owner who discovered another blue lantern symbol.
+3. Inspector Saad Ahmed – A police officer following the archive investigation.
+4. Haris Malik – A historian who knows the history of the old records office.
+5. The Lantern Circle – A secret group that protects important historical documents.
+6. An Unknown Informant – Someone who has been sending information throughout the investigation.
+
+### Main Evidence
+
+1. Blue Lantern Symbol – Appears in all four earlier cases.
+2. Four Case Files – Show that the earlier incidents were connected.
+3. Underground Map – Shows a hidden passage beneath the old records office.
+4. Lantern Circle Ledger – Contains names of people who protected the archive.
+5. Haris's Private Letter – Explains that he sent clues to the player.
+6. Missing Archive Page – Contains information about a powerful property fraud network.
+7. Old Photograph – Connects a person from the earlier cases to the Lantern Circle.
+8. Original Property Record – Reveals a connection between the Qureshi family property and the larger fraud network.
+9. Final Recorded Message – Reveals why the player was selected to investigate.
+
+### Final Truth
+**Responsible Person:** Haris Malik was the person who created the investigation trail.
+
+**Motive:** He wanted to find someone trustworthy who could protect the archive and expose the truth about the property fraud network.
+
+**What Happened:**
+
+Haris secretly connected the earlier cases.
+
+He placed clues in different locations so that a trustworthy investigator could discover the underground archive.
+
+The Lantern Circle was not responsible for the crimes in earlier cases.
+
+It was a group that protected historical records and evidence.
+
+The earlier cases were connected through a larger network of people hiding the truth.
+
+The player was not solving five unrelated mysteries.
+
+The player was uncovering one much bigger secret.
+
+### Supporting Evidence
+
+- Blue Lantern Symbol.
+- Four Case Files.
+- Lantern Circle Ledger.
+- Haris's Private Letter.
+- Underground Map.
+- Original Property Record.
+- Final Recorded Message.
+
+### Player Objective
+Discover who created the trail, why the five cases were connected, and what the Lantern Circle was protecting.
+
+### Gameplay Requirements
+This should be the most challenging and rewarding case.
+
+Players must:
+
+- Revisit information from earlier cases.
+- Connect evidence from multiple investigations.
+- Understand the blue lantern symbol.
+- Discover the relationship between the archive and the earlier crimes.
+- Identify who guided the investigation.
+- Understand the true purpose of the Lantern Circle.
+Earlier evidence should have new meaning in this level.
+
+Give players a strong feeling that everything they discovered was important.
+
+End the game with a memorable final revelation and a satisfying conclusion.
+
+---
+
+# 8. BLUE LANTERN – CONNECTING ALL FIVE CASES
+The blue lantern is the central mystery connecting the entire game.
+
+Important requirements:
+
+- Introduce the symbol subtly in Level 1.
+- Make it appear again in Level 2.
+- Include a more noticeable reference in Level 3.
+- Reveal another important connection in Level 4.
+- Explain its real significance in Level 5.
+Do not explain the symbol immediately.
+
+Allow players to notice it themselves.
+
+The final case must explain why the symbol appeared in the previous investigations.
+
+---
+
+# 9. FINAL REPORT SYSTEM – REQUIRED FOR ALL CASES
+Every final report in the current game contains three fields:
+
+1. Responsible Person.
+2. Motive.
+3. What Happened.
+
+Supporting evidence is collected automatically from the evidence inventory.
+Players must still discover the required clues before the report can be
+submitted. After a correct report, the game displays the collected clues that
+support the explanation.
+
+### How Final Reports Should Work
+Use simple multiple-choice options.
+
+Do not ask players to write long answers.
+
+The player must select:
+
+- One responsible person.
+- One motive.
+- One explanation of what happened.
+Difficulty should affect the complexity of the available options.
+
+**Early levels:**
+
+- Use fewer options.
+- Keep incorrect answers reasonably understandable.
+- Make the correct answer supported by clear clues.
+**Later levels:**
+
+- Introduce more possible answers.
+- Include believable but incorrect explanations.
+- Require multiple pieces of supporting evidence.
+- Make players compare evidence carefully.
+Do not make incorrect options random or unfair.
+
+### Feedback for Incorrect Answers
+If an answer is wrong:
+
+- Explain which part is incorrect.
+- Give a small hint based on evidence already discovered.
+- Allow the player to try again.
+- Do not remove collected evidence.
+- Do not restart the case.
+- Do not punish the player heavily.
+Example:
+
+"You are close! The security register proves that someone entered the storage room, but look again at the agreement to understand who wanted the property sold."
+
+### Feedback for Correct Answers
+If the player submits the correct report:
+
+- Display the existing case-solved animation.
+- Play the existing success sound.
+- Show the complete story explanation.
+- Explain how the evidence revealed the truth.
+- Award points.
+- Unlock the next case.
+The final report must not become available until the player has discovered the required essential evidence.
+
+---
+
+# 10. CHARACTER DIALOGUE REQUIREMENTS
+Characters should feel like real people.
+
+Do not make all characters speak in the same way.
+
+Each character should have:
+
+- A short introduction.
+- A personality.
+- Information about the incident.
+- A reason for being involved.
+- Dialogue that responds to the player's discoveries.
+- Additional information unlocked after finding relevant evidence.
+Important dialogue rules:
+
+- Use simple English.
+- Keep dialogue natural and interesting.
+- Avoid extremely long conversations.
+- Do not reveal the complete solution immediately.
+- Give players useful information through conversations.
+- Some characters can hide information, but their statements must have a reason.
+- Important information must be discoverable through dialogue or evidence.
+Create multiple dialogue stages where appropriate.
+
+For example:
+
+Before discovering evidence:
+"I have already told the police everything I know."
+
+After discovering relevant evidence:
+"Wait... where did you find that receipt? I thought nobody knew about it."
+
+---
+
+# 11. CASE INTRODUCTION SCREEN
+Before every case begins, show:
+
+- Case title.
+- Difficulty level.
+- Location.
+- What happened.
+- Important people involved.
+- Why investigation is necessary.
+- Player's mission.
+- Start Investigation button.
+Use simple English and short paragraphs.
+
+Allow players to revisit the introduction during gameplay.
+
+---
+
+# 12. GAMEPLAY EXPERIENCE
+The player should always understand what to do next.
+
+Provide:
+
+- A clear current objective.
+- Highlighted interactive objects.
+- Simple evidence descriptions.
+- Easy character conversations.
+- Readable evidence inventory.
+- Simple evidence board.
+- Optional hints.
+- Clear final report.
+Do not make essential clues extremely difficult to find.
+
+Players should be able to revisit collected evidence.
+
+Do not allow players to submit the final report before discovering the required important evidence.
+
+All five cases must have different environments, stories, characters and discoveries.
+
+---
+
+# 13. TECHNICAL IMPLEMENTATION REQUIREMENTS
+Before making changes:
+
+1. Inspect the existing project structure.
+2. Identify how cases, evidence, characters, dialogue and final reports are currently stored.
+3. Identify the existing game progression system.
+4. Identify how evidence collection and unlocking work.
+5. Understand the current frontend/backend communication.
+Then integrate the new stories into the existing structure.
+
+Important:
+
+- Reuse existing components wherever possible.
+- Do not duplicate functionality.
+- Do not break existing routes.
+- Do not change the database architecture unnecessarily.
+- Do not remove existing authentication.
+- Preserve existing user progress wherever possible.
+- Keep existing animations and sound effects.
+- Make sure all evidence IDs and references are consistent.
+- Ensure every final report references the correct evidence.
+- Ensure the next level unlocks only after the current case is solved.
+- Ensure the blue lantern references remain consistent across all five cases.
+If database changes are necessary, make backward-compatible updates and preserve existing data.
+
+Do not just display the stories as static text.
+
+Integrate them into the actual playable investigation system.
+
+---
+
+# 14. TESTING REQUIREMENTS
+After implementation, test all five cases.
+
+Check:
+
+- Case introductions display correctly.
+- Characters and dialogue work.
+- Objects can be inspected.
+- Evidence can be collected.
+- Evidence descriptions are correct.
+- Evidence appears in the inventory.
+- Evidence board works.
+- Hints work.
+- Final reports contain the correct options.
+- Incorrect answers provide helpful feedback.
+- Correct answers solve the case.
+- Points are awarded.
+- Next cases unlock correctly.
+- Earlier cases remain accessible according to the existing progression system.
+- The blue lantern connection is consistent.
+- No existing game functionality has been broken.
+
+---
+
+# FINAL GOAL
+Create a suspenseful Pakistani detective adventure where players gradually become better investigators.
+
+The experience should progress from a simple missing-document mystery to a complicated investigation connecting five cases.
+
+Players should feel:
+
+- Curious about every character.
+- Excited to discover new evidence.
+- Interested in understanding hidden motives.
+- Surprised by unexpected revelations.
+- Motivated to complete the next level.
+- Rewarded for remembering details from earlier cases.
+**Most important design principle:**
+
+# 15. FINAL REPORT ANSWER KEY – CURRENT GAME
+Use these exact selections when testing the Final Investigation Report.
+The report currently asks for Responsible Person, Motive, and What Actually
+Happened. Supporting clues are shown automatically after a correct submission.
+
+## Case 1 – The Secret of Haveli No. 7
+
+**Responsible Person:** Hamza Qureshi
+
+**Motive:** Sell the property and receive money without permission
+
+**What Actually Happened:** Hamza took the documents; Nadeem discovered him and left to find help.
+
+**Required collected clues:** Torn Agreement; Security Register; Hidden Property File; Nadeem’s Voice Message.
+
+## Case 2 – The Last Train to Karachi
+
+**Responsible Person:** Bilal Ahmed
+
+**Motive:** Stop Hamza from exposing a fake railway contract
+
+**What Actually Happened:** Bilal changed the seat and hid the suitcase; Hamza left with Mehwish’s help.
+
+**Required collected clues:** Wrong Ticket; Ticket Register; Hidden Luggage Receipt; Mehwish’s Message.
+
+## Case 3 – The Guest Who Never Arrived
+
+**Responsible Person:** Kamran Malik
+
+**Motive:** Recover documents that could expose his financial fraud
+
+**What Actually Happened:** Kamran followed Areeba and searched her room after she left with evidence copies.
+
+**Required collected clues:** Driver’s Receipt; Torn Photograph; Hidden Letter; Receptionist’s Diary; Missing Document Copy.
+
+## Case 4 – The Midnight Show
+
+**Responsible Person:** Usman Shah
+
+**Motive:** Destroy proof of his family’s old financial crime
+
+**What Actually Happened:** Usman took the reel and blamed equipment failure; Nadia had saved a copy.
+
+**Required collected clues:** Projector Record; Manager’s Key; Recovered Film Clip; Nadia’s Letter; Old Payment Record.
+
+## Case 5 – The Secret Beneath the City
+
+**Responsible Person:** Haris Malik
+
+**Motive:** Find someone trustworthy to protect the archive and expose the fraud network
+
+**What Actually Happened:** Haris connected the cases and placed clues leading to the underground archive.
+
+**Required collected clues:** Blue Lantern Symbol; Four Case Files; Lantern Circle Ledger; Haris’s Private Letter; Underground Map; Original Property Record; Final Recorded Message.
+
+Make the first case easy to understand, the second case interesting to investigate, the third case challenging to connect, the fourth case surprising to uncover, and the fifth case unforgettable.
+
+Preserve the existing MERN game and integrate these changes without rebuilding it.

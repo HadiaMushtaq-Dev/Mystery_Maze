@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { createCase, deleteCase, getCase, listCases, updateCase } from '../controllers/caseController.js';
+import { adminOnly, protect } from '../middleware/authMiddleware.js';
+const router = Router();
+router.get('/', protect, listCases);
+router.get('/:id', protect, getCase);
+router.post('/', protect, adminOnly, createCase);
+router.put('/:id', protect, adminOnly, updateCase);
+router.delete('/:id', protect, adminOnly, deleteCase);
+export default router;
