@@ -6,6 +6,10 @@ import authRoutes from './routes/authRoutes.js';
 import caseRoutes from './routes/caseRoutes.js';
 import progressRoutes from './routes/progressRoutes.js';
 import leaderboardRoutes from './routes/leaderboardRoutes.js';
+import 'dotenv/config';
+import dns from 'dns';
+dns.setServers(['1.1.1.1', '8.8.8.8']);
+
 
 const app = express();
 app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173' }));
