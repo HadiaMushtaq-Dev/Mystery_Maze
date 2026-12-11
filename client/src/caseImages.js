@@ -54,16 +54,20 @@ const clueEvidenceImages = {
   }
 };
 
+function optimizedImagePath(image) {
+  return image.replace(/\.(?:png|jpe?g)$/i, '.jpg');
+}
+
 export function caseImages(levelNumber) {
   const name = caseImageNames[Number(levelNumber)];
   if (!name) return { main: '', evidence: '' };
   return {
-    main: `/images/${name}_main.png`,
-    evidence: `/images/${name}_evidence.png`
+    main: `/images/optimized/${name}_main.jpg`,
+    evidence: `/images/optimized/${name}_evidence.jpg`
   };
 }
 
 export function evidenceImage(levelNumber, clueKey) {
   const image = clueEvidenceImages[Number(levelNumber)]?.[clueKey];
-  return image ? `/images/evidence/${image}` : '';
+  return image ? `/images/optimized/evidence/${optimizedImagePath(image)}` : '';
 }
